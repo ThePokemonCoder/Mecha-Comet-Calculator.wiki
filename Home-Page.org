@@ -1,0 +1,2 @@
+Welcome to the Mecha Comet Calculator Project Wiki
+This is an project to make an default or main calculator app for the Mecha Comet, a new and groundbreaking handheld computer which takes technology to another level. Feel free to explore and go to issues for any bugs/ feature requests. Thank you for visiting this page
